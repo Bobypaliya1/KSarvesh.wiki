@@ -1,0 +1,10 @@
+Welcome to the KSarvesh wiki!
+{
+  "rangeStrategy": "pin",
+  "ignorePaths": ["examples/**"],
+  "packageRules": [{
+    "packagePatterns": ["^angular.*"],
+    "groupName": "angular",
+    "automerge": true
+  }]
+}
